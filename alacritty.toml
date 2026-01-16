@@ -30,7 +30,7 @@ padding = { x = 12, y = 13 }
 dynamic_padding = true
 # Window opacity (0.0 fully transparent, 1.0 opaque)
 
-opacity = 0.93
+opacity = 0.96
 # Start maximized for convenience
 startup_mode = "Maximized"
 # Window title
