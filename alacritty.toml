@@ -1,0 +1,143 @@
+[terminal]
+[terminal.shell]
+program = "wsl.exe"
+args = ["~"]
+
+
+# GENERAL
+
+[general]
+# Live reload config without restarting
+
+live_config_reload = true
+# Start shell in current directory
+working_directory = "None"
+# Enable IPC for external messaging
+ipc_socket = true
+
+# ENVIRONMENT VARIABLES
+
+[env]
+
+# Example: scale factor for X11
+WINIT_X11_SCALE_FACTOR = "1.0"
+
+
+# WINDOW SETTINGS
+[window]
+# Start with some padding
+padding = { x = 12, y = 13 }
+dynamic_padding = true
+# Window opacity (0.0 fully transparent, 1.0 opaque)
+
+opacity = 0.93
+# Start maximized for convenience
+startup_mode = "Maximized"
+# Window title
+title = "Alacritty"
+dynamic_title = true
+# Window decorations
+decorations = "Full"
+# Prefer resizing in cell increments
+
+resize_increments = true
+
+# SCROLLING
+[scrolling]
+# How many lines to remember in scrollback
+history = 10000
+# Number of lines per scroll
+multiplier = 3
+
+[font]
+normal = { family = "Cascadia Code" }
+
+bold = { family = "Cascadia Code", style = "Bold" }
+italic = { family = "Cascadia Code", style = "Italic" }
+bold_italic = { family = "Cascadia Code", style = "Bold Italic" }
+size = 11.5
+
+offset = { x = 0, y = 0 }
+glyph_offset = { x = 0, y = 0 }
+builtin_box_drawing = true
+
+
+# COLORS
+[colors]
+
+primary = { foreground = "#d8d8d8", background = "#242424", dim_foreground = "#828482" }
+cursor = { text = "CellBackground", cursor = "CellForeground" }
+selection = { text = "CellBackground", background = "#6a9fb5" }
+draw_bold_text_with_bright_colors = true
+
+[colors.normal]
+black = "#1e1e2e"
+red = "#ff5370"
+green = "#c3e88d"
+yellow = "#ffcb6b"
+blue = "#82aaff"
+magenta = "#c792ea"
+cyan = "#89ddff"
+white = "#f8f8f2"
+
+[colors.bright]
+black = "#4d4d4d"
+red = "#ff5370"
+green = "#c3e88d"
+yellow = "#ffcb6b"
+blue = "#82aaff"
+
+magenta = "#c792ea"
+cyan = "#89ddff"
+white = "#ffffff"
+
+# BELL
+[bell]
+
+animation = "EaseOut"
+duration = 200
+color = "#ff5555"
+command = "None"
+
+# SELECTION
+[selection]
+semantic_escape_chars = ",│`|:\"' ()[]{}<>\t"
+save_to_clipboard = true
+
+# HINTS
+[hints]
+alphabet = "asdfghjklqwertyuiopzxcvbnm"
+[[hints.enabled]]
+command = "xdg-open"
+hyperlinks = true
+post_processing = true
+persist = false
+mouse.enabled = true
+binding = { key = "O", mods = "Control|Shift" }
+regex = "(https?://|file://|git://)[^\\s]+"
+
+# KEYBOARD
+[keyboard]
+bindings = [
+  { key = "N", mods = "Control|Shift", action = "CreateNewWindow" },
+  { key = "T", mods = "Control|Shift", action = "SpawnNewInstance" },
+  { key = "C", mods = "Control|Shift", action = "Copy" },
+  { key = "V", mods = "Control|Shift", action = "Paste" },
+
+  { key = "=", mods = "Control", action = "IncreaseFontSize" },
+  { key = "-", mods = "Control", action = "DecreaseFontSize" },
+  { key = "0", mods = "Control", action = "ResetFontSize" },
+]
+
+
+# DEBUG
+
+[debug]
+render_timer = false
+persistent_logging = false
+
+log_level = "Warn"
+renderer = "None"
+
+highlight_damage = false
+prefer_egl = false
