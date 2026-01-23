@@ -22,7 +22,6 @@ ipc_socket = true
 # Example: scale factor for X11
 WINIT_X11_SCALE_FACTOR = "1.0"
 
-
 # WINDOW SETTINGS
 [window]
 # Start with some padding
@@ -30,7 +29,7 @@ padding = { x = 12, y = 13 }
 dynamic_padding = true
 # Window opacity (0.0 fully transparent, 1.0 opaque)
 
-opacity = 0.96
+opacity = 0.98
 # Start maximized for convenience
 startup_mode = "Maximized"
 # Window title
@@ -93,11 +92,7 @@ white = "#ffffff"
 
 # BELL
 [bell]
-
-animation = "EaseOut"
-duration = 200
-color = "#ff5555"
-command = "None"
+duration = 0
 
 # SELECTION
 [selection]
