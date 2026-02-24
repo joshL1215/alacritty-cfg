@@ -29,7 +29,7 @@ padding = { x = 12, y = 13 }
 dynamic_padding = true
 # Window opacity (0.0 fully transparent, 1.0 opaque)
 
-opacity = 0.98
+opacity = 0.99
 # Start maximized for convenience
 startup_mode = "Maximized"
 # Window title
@@ -54,7 +54,7 @@ normal = { family = "Cascadia Code" }
 bold = { family = "Cascadia Code", style = "Bold" }
 italic = { family = "Cascadia Code", style = "Italic" }
 bold_italic = { family = "Cascadia Code", style = "Bold Italic" }
-size = 11.5
+size = 10
 
 offset = { x = 0, y = 0 }
 glyph_offset = { x = 0, y = 0 }
@@ -103,7 +103,7 @@ save_to_clipboard = true
 [hints]
 alphabet = "asdfghjklqwertyuiopzxcvbnm"
 [[hints.enabled]]
-command = "xdg-open"
+command = { program = "cmd", args = ["/c", "start", ""] }
 hyperlinks = true
 post_processing = true
 persist = false
@@ -124,6 +124,10 @@ bindings = [
   { key = "0", mods = "Control", action = "ResetFontSize" },
 ]
 
+[[mouse.bindings]]
+mouse = "Left"
+mods = "Control"
+action = "Open"
 
 # DEBUG
 
